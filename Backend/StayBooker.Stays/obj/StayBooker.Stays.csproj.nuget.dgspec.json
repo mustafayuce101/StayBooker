@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/saitbedirhanpala/Desktop/MercorLastSprint/Mercor3/model_b/StayBooker.Backend/Modules/StayBooker.Stays/StayBooker.Stays.csproj": {}
+  },
+  "projects": {
+    "/Users/saitbedirhanpala/Desktop/MercorLastSprint/Mercor3/model_b/StayBooker.Backend/Modules/StayBooker.Stays/StayBooker.Stays.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/saitbedirhanpala/Desktop/MercorLastSprint/Mercor3/model_b/StayBooker.Backend/Modules/StayBooker.Stays/StayBooker.Stays.csproj",
+        "projectName": "StayBooker.Stays",
+        "projectPath": "/Users/saitbedirhanpala/Desktop/MercorLastSprint/Mercor3/model_b/StayBooker.Backend/Modules/StayBooker.Stays/StayBooker.Stays.csproj",
+        "packagesPath": "/Users/saitbedirhanpala/.nuget/packages/",
+        "outputPath": "/Users/saitbedirhanpala/Desktop/MercorLastSprint/Mercor3/model_b/StayBooker.Backend/Modules/StayBooker.Stays/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/saitbedirhanpala/Desktop/MercorLastSprint/Mercor3/model_b/NuGet.Config",
+          "/Users/saitbedirhanpala/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/10.0.102/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "OrchardCore.Admin.Abstractions": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.ContentFields": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.ContentManagement": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.ContentManagement.Abstractions": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Data.YesSql": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.DisplayManagement": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Flows": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Media.Abstractions": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Module.Targets": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Navigation.Core": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Recipes.Abstractions": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            },
+            "OrchardCore.Taxonomies": {
+              "target": "Package",
+              "version": "[2.1.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.23, 8.0.23]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/10.0.102/libexec/sdk/10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
